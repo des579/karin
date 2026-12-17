@@ -1,5 +1,3 @@
-print("MP network")
-
 STA_IF: int = 0
 AP_IF: int = 1
 
